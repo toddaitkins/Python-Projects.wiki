@@ -1,4 +1,4 @@
-Welcome to the Python-Beginner-Projects wiki!
+Welcome to my Python Projects wiki!
 
 [chessboard.py](https://github.com/toddaitkins/Python-Beginner-Projects/wiki/chessboard.py)
 
