@@ -1,0 +1,1 @@
+A simple program that uses numpy to generate the graphs of sine vs. cosine using the graphics available in Tkinter.
